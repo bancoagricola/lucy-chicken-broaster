@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4E8"/>
+      <stop offset="100%" stop-color="#FFE0BE"/>
+    </linearGradient>
+    <filter id="shadow4" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#321B12" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg4)"/>
+  <circle cx="200" cy="140" r="105" fill="#FFAD32" opacity="0.25"/>
+  <circle cx="200" cy="140" r="90" fill="#FFFDF9" stroke="#F28C00" stroke-width="2" stroke-dasharray="6,4" opacity="0.6"/>
+
+  <!-- Pierna Pernil Completa -->
+  <g filter="url(#shadow4)" transform="translate(100, 50)">
+    <!-- Huesito pierna -->
+    <path d="M40,140 L65,95" stroke="#FFFDF9" stroke-width="15" stroke-linecap="round"/>
+    <circle cx="34" cy="144" r="8" fill="#FFFDF9" stroke="#E2D4C5" stroke-width="2"/>
+    <circle cx="48" cy="148" r="8" fill="#FFFDF9" stroke="#E2D4C5" stroke-width="2"/>
+
+    <!-- Pernil grande + pierna -->
+    <path d="M70,90 C50,60 70,20 120,25 C165,30 180,75 160,115 C140,145 95,135 70,90 Z" fill="#D96E06" stroke="#910D1E" stroke-width="3"/>
+    <path d="M78,85 C62,60 80,30 118,34 C152,38 165,74 148,106 C132,130 98,122 78,85 Z" fill="#F28C00"/>
+    <ellipse cx="118" cy="65" rx="35" ry="20" fill="#FFC875" opacity="0.6" transform="rotate(-15, 118, 65)"/>
+
+    <!-- Puntos crujientes broaster -->
+    <circle cx="100" cy="50" r="2.5" fill="#FFF4E8"/>
+    <circle cx="130" cy="65" r="2" fill="#FFF4E8"/>
+    <circle cx="115" cy="90" r="2.5" fill="#FFF4E8"/>
+    <circle cx="85" cy="80" r="2" fill="#FFF4E8"/>
+  </g>
+
+  <!-- Etiqueta -->
+  <rect x="95" y="220" width="210" height="42" rx="21" fill="#B51226"/>
+  <text x="200" y="247" text-anchor="middle" fill="#FFFDF9" font-family="'Barlow Condensed', sans-serif" font-weight="bold" font-size="20" letter-spacing="1">PIERNA PERNIL COMPLETA</text>
+</svg>
