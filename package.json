@@ -1,0 +1,10 @@
+{
+  "name": "lucy-mobile-ordering",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Aplicación web móvil para pedidos con integración a WhatsApp Business — LUCY Chicken Broaster",
+  "scripts": {
+    "build": "echo Static site ready"
+  }
+}

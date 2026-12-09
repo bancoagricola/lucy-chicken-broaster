@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4E8"/>
+      <stop offset="100%" stop-color="#FFE0BE"/>
+    </linearGradient>
+    <filter id="shadow6" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#321B12" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg6)"/>
+  <circle cx="200" cy="140" r="105" fill="#FFAD32" opacity="0.25"/>
+  <circle cx="200" cy="140" r="90" fill="#FFFDF9" stroke="#F28C00" stroke-width="2" stroke-dasharray="6,4" opacity="0.6"/>
+
+  <!-- Pechuga Completa (Dos mitades generosas) -->
+  <g filter="url(#shadow6)" transform="translate(85, 45)">
+    <!-- Mitad Izquierda -->
+    <path d="M45,120 C25,75 55,30 105,35 C135,40 145,85 125,120 C105,140 60,140 45,120 Z" fill="#D96E06" stroke="#910D1E" stroke-width="3"/>
+    <path d="M53,112 C38,78 62,44 100,45 C124,48 132,84 116,112 C98,128 64,128 53,112 Z" fill="#F28C00"/>
+    
+    <!-- Mitad Derecha -->
+    <path d="M115,125 C100,85 125,35 175,40 C205,45 210,95 190,125 C170,145 125,145 115,125 Z" fill="#B51226" stroke="#321B12" stroke-width="2.5"/>
+    <path d="M123,118 C110,88 130,50 170,52 C194,56 198,92 182,118 C164,132 133,132 123,118 Z" fill="#E87400"/>
+    
+    <ellipse cx="145" cy="75" rx="36" ry="18" fill="#FFC875" opacity="0.6"/>
+    <!-- Puntos crujientes -->
+    <circle cx="85" cy="75" r="2.5" fill="#FFF4E8"/>
+    <circle cx="160" cy="80" r="2.5" fill="#FFF4E8"/>
+    <circle cx="125" cy="95" r="2" fill="#FFF4E8"/>
+  </g>
+
+  <!-- Etiqueta -->
+  <rect x="100" y="220" width="200" height="42" rx="21" fill="#B51226"/>
+  <text x="200" y="247" text-anchor="middle" fill="#FFFDF9" font-family="'Barlow Condensed', sans-serif" font-weight="bold" font-size="20" letter-spacing="1">PECHUGA COMPLETA</text>
+</svg>
